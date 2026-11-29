@@ -31,6 +31,12 @@ typ: aufgaben
 - [ ] [[Zählerschrank-Check]]: Dritten Instagram-Post in Canva fertigstellen und gegenlesen
 - [ ] [[Mein Vorteil]] prüfen: Stunden pro Woche, Budget und No-Gos ergänzen
 
+- [ ] [[Zählerschrank-Check]]: **Arbeitsvertrag lesen** (Nebentätigkeit, Wettbewerb, Rechte an Arbeitsergebnissen, Verschwiegenheit), ob angestellt oder selbstständig notieren, 1 h → [[Schutz von Idee und App#4. Arbeitgeber-Frage ⚖️ (offen, bitte Anwalt/Steuerberater)]]
+- [ ] [[Zählerschrank-Check]]: **Code: Regelwerk serverseitig** – `regelwerk.ts` + `regeln.json` in die Edge Function (`POST /bewerten`), App bekommt nur Ergebnis + Fundstelle (nur ausgelöste Regeln), Tests mitziehen; Abwägung Offline/Funkloch im PR nennen; **vor dem Livegang bei Netlify** → [[Schutz von Idee und App#2. Technischer Befund: Regelwerk liegt im Bundle]]
+- [ ] [[Zählerschrank-Check]]: Nutzungsbedingungen für Tester entwerfen (kein Kopieren/Abtasten/Reverse Engineering, Zugangsdaten nicht weitergeben), Endfassung prüfen lassen → [[Schutz von Idee und App]], [[Rechtliches]]
+- [ ] [[Zählerschrank-Check]]: Anwaltstermin einmalig bündeln: Arbeitgeber-Frage, Nutzungsbedingungen, Marke „Zählerklar“, GeschGehG-Maßnahmen (Fragenliste in [[Schutz von Idee und App]]), Angebot vorher einholen
+- [ ] [[Zählerschrank-Check]]: Marke „Zählerklar“ beim DPMA anmelden (erst nach sauberer Recherche, ca. 300 € für bis zu 3 Klassen, prüfen) → [[ADR-0006 Produktname Zählerklar]]
+
 ## Irgendwann
 - [ ] [[Zählerschrank-Check]]: Reel mit Bildschirmaufnahme der App
 - [ ] [[Zählerschrank-Check]]: Double-Opt-in für die Warteliste
