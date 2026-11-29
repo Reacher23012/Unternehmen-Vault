@@ -10,6 +10,7 @@ datum: 2026-11-29
 - Neue Notiz [[Schutz von Idee und App]]: was in Deutschland schützbar ist (Idee nein, Code/Name ja, Regelwerk nur als Geschäftsgeheimnis mit Maßnahmen), technischer Befund, Verträge, Arbeitgeber-Frage, Schutz durch Tempo, priorisierte Maßnahmen, Fragenliste für den Anwalt.
 - **Befund:** `web/src/regeln.json` wird über `regelwerk.ts` ins App-Bundle gebaut; bei öffentlichem Hosting läge das ganze Regelwerk offen. Lösung skizziert: Auswertung in die Edge Function.
 - Fünf neue Aufgaben unter „Als Nächstes“ in [[Aufgaben]], darunter die Code-Aufgabe „Regelwerk serverseitig“ für eine spätere Nachtschicht. Projektnotiz [[Zählerschrank-Check]] ergänzt.
+- PR: https://github.com/Reacher23012/Unternehmen-Vault/pull/56
 - Kein Code-PR, weil die Aufgabe bewusst nur den Vault betraf.
 - Annahme: ob du angestellt oder selbstständig bist, steht nirgends im Vault; die Notiz behandelt beide Fälle als offen.
 
