@@ -7,7 +7,7 @@ datum: 2026-11-30
 **Ziel:** Schutzkonzept „Idee und App vor Diebstahl schützen“ als Wissensnotiz schreiben (nur Vault, kein Code geändert).
 
 **Ergebnis:**
-- Neue Notiz [[Schutz von Idee und App]]: Schutzmöglichkeiten in Deutschland, technischer Befund, Verträge, Arbeitgeber-Frage, Maßnahmenliste mit Kosten. Pull Request: PR_LINK
+- Neue Notiz [[Schutz von Idee und App]]: Schutzmöglichkeiten in Deutschland, technischer Befund, Verträge, Arbeitgeber-Frage, Maßnahmenliste mit Kosten. Pull Request: https://github.com/Reacher23012/Unternehmen-Vault/pull/57
 - **Befund:** `web/src/regeln.json` und die Regelauswertung stecken im Web-Bundle; das gesamte Regelwerk (Kern des Vorsprungs) ist für jeden Besucher lesbar. Lösung skizziert: Auswertung in die Edge Function.
 - Neue Aufgaben in [[Aufgaben]] unter „Als Nächstes“ (Repo privat prüfen, Code „Regelwerk serverseitig“, Arbeitsvertrag/Anwalt, NDA + Nutzungsbedingungen). Projektnotiz [[Zählerschrank-Check]] ergänzt.
 - Code-Repo unverändert, kein Code-PR.
