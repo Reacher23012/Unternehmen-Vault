@@ -29,6 +29,7 @@ Ein Elektriker fotografiert einen Zählerschrank, und die App sagt ihm, welche M
 | Impressum / Datenschutz | Entwurf, E-Mail fehlt, prüfen lassen → [[Rechtliches]] |
 | Marketing Phase 1 | Direktansprache: Flyer A5 (Entwurf), WhatsApp-Texte → [[Direktansprache]] |
 | Instagram (Phase 2) | 3 Posts in Canva, Bildtexte fertig, Konto fehlt → [[Instagram]] |
+| Schutzkonzept | Analyse steht (03.12.): Regelwerk liegt im Browser-Bundle → vor öffentlichem Hosting serverseitig auslagern; Arbeitgeber-Frage ⚖️ offen → [[Schutz von Idee und App]] |
 | Validierung | 0 Fälle, 0 Gespräche, 0 Einträge → [[Validierung & Go-No-Go]], Leitfaden steht → [[Gesprächsleitfaden]] |
 
 ## Weitere Zielgruppen (Hypothesen, 04.10.2026)
