@@ -12,7 +12,7 @@ Schutzkonzept „Idee und App vor Diebstahl schützen“ für [[Zählerschrank-C
 - Neue Notiz [[Schutz von Idee und App]]: Schutzmöglichkeiten in Deutschland (Idee, Code, Marke, Know-how, Patent), technischer Befund zum Regelwerk, Verträge, Arbeitgeber-Frage, Schutz durch Tempo, priorisierte Maßnahmenliste mit Kosten.
 - **Technischer Befund bestätigt:** `web/src/regeln.json` und `regelwerk.ts` werden ins öffentliche App-Bundle gebaut. Der Zugangscode schützt nur das Backend, nicht das Regelwerk. Lösungsskizze: Auswertung in die Edge Function (`POST /bewerte`), nur mit Login sinnvoll.
 - Vier neue Zeilen in [[Aufgaben]] unter „Als Nächstes“ (Arbeitsvertrag/Anwalt, Tester-Vereinbarung, Marke, Code „Regelwerk serverseitig“). Die Code-Aufgabe ist mit ⏸ markiert: Sie hat Vorrang erst **nach Go** (Regel „erst verkaufen, dann bauen“ im [[Ideen-System]]).
-- Kein Code geändert, daher kein PR im Code-Repo. Vault-PR: siehe unten in der Aufgabenzeile.
+- Kein Code geändert, daher kein PR im Code-Repo. Vault-PR: https://github.com/Reacher23012/Unternehmen-Vault/pull/60
 
 **Annahmen:** Rechtsstand, Gebühren (Marke ~290 €, Erstberatung max. 190 € netto) stammen aus allgemeinem Wissen ohne Netzrecherche und sind als „⚖️ prüfen“ markiert. Ob ein Anstellungsverhältnis besteht, ist im Vault nicht belegt – die Notiz geht davon aus und stellt die Fragen offen.
 
