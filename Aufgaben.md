@@ -17,6 +17,10 @@ typ: aufgaben
 - [ ] [[Zählerschrank-Check]]: 20 reale Schränke mit der App erfassen
 
 ## Als Nächstes
+- [ ] [[Zählerschrank-Check]]: Arbeitsvertrag lesen (Nebentätigkeit, Wettbewerb, Rechte an Arbeitsergebnissen), ggf. Erstberatung Fachanwalt Arbeitsrecht → [[Schutz von Idee und App#4. Arbeitgeber-Frage (offen, für Anwalt/Steuerberater)]]
+- [ ] [[Zählerschrank-Check]]: Tester-Vereinbarung (Mini-NDA) als Entwurf vor dem Mittesten; Nutzungsbedingungen für die App → [[Schutz von Idee und App#3. Verträge und Zugang]]
+- [ ] [[Zählerschrank-Check]]: Marke „Zählerklar“: DPMAregister-Recherche (kostenlos), dann Wortmarke anmelden (~290 €) vor Flyer/Instagram/Landingpage live → [[Schutz von Idee und App#6. Maßnahmenliste (priorisiert)]]
+- [ ] [[Zählerschrank-Check]]: **Code: Regelwerk serverseitig** (`POST /bewerte` in der Edge Function, App bekommt nur Ergebnis + Fundstelle, Server schreibt `ergebnis_tool`/`regeln` in den Fall, Test mit Excel-Beispielzeile; Live-Ampel entprellen oder ersetzen; Rate-Limit) → [[Schutz von Idee und App#2. Technischer Befund: Das Regelwerk liegt beim Nutzer]] *(⏸ erst nach Go bzw. vor öffentlichem Launch mit Zahlung, zusammen mit „Login statt Zugangscode“; Nachtschicht überspringt das vorerst)*
 - [ ] [[Zählerschrank-Check]]: QR-Codes der 3 Druckvorlagen mit dem Handy testen, dann drucken → [[Direktansprache]]
 - [ ] [[Zählerschrank-Check]]: Instagram vorbereiten: Impressum-Link (hängt an [[Rechtliches]]), Canva-Posts 1–3 auf „Zählerklar“ umstellen, Posts 1–10 fachlich gegenlesen → [[Instagram-Posts 1–10]]
 - [ ] [[Zählerschrank-Check]]: Eigene Fotos echter Zählerschränke für Rätsel-Posts sammeln (ohne Adresse, Namen, Zählernummer)
