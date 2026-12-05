@@ -57,6 +57,9 @@ Nach [[Ideen-System]] · Geldmodelle: [[Geldmodelle für KI-Ideen]]
 ## Go/No-Go
 10 von 15 Kollegen haben das Problem mind. monatlich · 5 zahlen ≥ 30 €/Monat · Trefferquote ≥ 85 % bei 20 Fällen · 100 Wartelisten-Einträge in 4 Wochen. **3 von 4 → MVP bauen**, sonst Wissen als Schulung/Checkliste verkaufen.
 
+## Stand 05.12.2026 (Nachtschicht)
+Schutzkonzept geschrieben: [[Schutz von Idee und App]]. Wichtigste Befunde: Das Regelwerk liegt über `regeln.json` im öffentlichen App-Bundle (Lösung: serverseitig auswerten, neue Code-Aufgabe), und die Arbeitgeber-Frage (Eigentum, Nebentätigkeit, Wettbewerb) sollte vor Livegang vom Anwalt geklärt werden.
+
 ## Nächster Schritt
 **03.10. (abends):** Das Marketing-Material steht: 3 Druckvorlagen, Instagram-Posts 1–10, WhatsApp-Business-Texte und das Anschreiben an die Handwerkskammern → [[Direktansprache]], [[Instagram-Posts 1–10]], [[Anschreiben Handwerkskammern]]. Vor dem Druck: QR-Codes testen und den Namen prüfen. Vorrang haben weiter die Gespräche. → [[2026-10-03 Zählerklar – Sicherheit, Name, Marketing-Material]]
 
