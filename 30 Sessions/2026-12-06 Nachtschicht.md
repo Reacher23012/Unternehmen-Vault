@@ -6,7 +6,7 @@ datum: 2026-12-06
 
 **Ziel:** Schutzkonzept „Idee und App vor Diebstahl schützen“ als Wissensnotiz erstellen, ohne Code zu ändern.
 
-**Ergebnis:** [[Schutz von Idee und App]] geschrieben (Schutzmöglichkeiten, technischer Befund, Verträge, Arbeitgeber-Frage, Maßnahmenliste). Technischer Befund: `web/src/regeln.json` und `regelwerk.ts` werden ins Browser-Bundle gebaut, das gesamte Regelwerk liegt also beim Nutzer. Lösungsskizze: Auswertung in die Edge Function. Neue Aufgaben in [[Aufgaben]] angelegt, [[Zählerschrank-Check]] ergänzt. Kein Code-PR (nur Vault-Aufgabe). Vault-PR: PR_VAULT
+**Ergebnis:** [[Schutz von Idee und App]] geschrieben (Schutzmöglichkeiten, technischer Befund, Verträge, Arbeitgeber-Frage, Maßnahmenliste). Technischer Befund: `web/src/regeln.json` und `regelwerk.ts` werden ins Browser-Bundle gebaut, das gesamte Regelwerk liegt also beim Nutzer. Lösungsskizze: Auswertung in die Edge Function. Neue Aufgaben in [[Aufgaben]] angelegt, [[Zählerschrank-Check]] ergänzt. Kein Code-PR (nur Vault-Aufgabe). Vault-PR: https://github.com/Reacher23012/Unternehmen-Vault/pull/62
 
 **Annahmen:** Die erste „Jetzt“-Aufgabe (Gespräche) und die weiteren brauchen echte Menschen, Zugänge oder Konten, daher die Schutzaufgabe als erste machbare gewählt. Rechtsaussagen sind Analyse, keine Beratung, Kosten Größenordnungen. Repo `zaehlerschrank-check` ist privat (geprüft).
 
