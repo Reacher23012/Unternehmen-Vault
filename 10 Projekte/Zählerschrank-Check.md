@@ -42,6 +42,9 @@ Idee: nicht nur Elektriker, sondern auch **Hauseigentümer** und **SHK-Betriebe*
 
 **Einordnung:** Kein Richtungswechsel vor den ersten Gesprächen. A und B werden als Zusatzfragen mitvalidiert, C bleibt Hypothese. Im B2C-Fall nie „Mängelliste“, sondern „Ersteinschätzung, Prüfung durch Elektrofachkraft nötig“.
 
+## Schutzkonzept (Nachtschicht 06.12.2026)
+Analyse in [[Schutz von Idee und App]]: Die Idee ist nicht schützbar. Wichtigster Befund: **Das ganze Regelwerk steckt im Browser-Bundle** (`regeln.json` + `regelwerk.ts`). Bis zum Livegang die App nicht öffentlich hosten. Lösung: Regelauswertung in die Edge Function, als eigene Aufgabe angelegt. Dazu NDA für Mittester, Nutzungsbedingungen und die offene Arbeitgeber-Frage (Anwalt). Die Priorität bleibt: erst die Gespräche.
+
 ## Score (vorläufig, 03.10.2026)
 | Kriterium | Punkte | Begründung |
 |---|---|---|
