@@ -12,7 +12,7 @@ Schutzkonzept „Idee und App vor Diebstahl schützen“ als Wissensnotiz schrei
 - Neue Notiz [[Schutz von Idee und App]]: Schutzmöglichkeiten in Deutschland, technischer Befund, Verträge, Arbeitgeber-Frage, Schutz durch Tempo, priorisierte Maßnahmenliste.
 - **Befund:** `web/src/regeln.json` und die Auswertelogik `web/src/regelwerk.ts` stehen im ausgelieferten App-Bundle, das ganze Regelwerk R01–R26 ist im Browser lesbar. Lösungsskizze: Auswertung per `POST /bewerte` in die Edge Function.
 - Drei neue Aufgaben unter „Als Nächstes“ in [[Aufgaben]] (Arbeitgeber-Frage, Code „Regelwerk serverseitig“, NDA/Nutzungsbedingungen-Entwurf).
-- Vault-PR: PRLINK
+- Vault-PR: https://github.com/Reacher23012/Unternehmen-Vault/pull/64
 
 Annahmen: Ob ein Arbeitsverhältnis besteht, ist aus dem Vault nicht ersichtlich, daher als bedingte offene Frage behandelt. Kostenangaben (z. B. DPMA ca. 290 €) sind Richtwerte aus meinem Wissen und vor Nutzung zu prüfen. Keine Rechtsberatung.
 
