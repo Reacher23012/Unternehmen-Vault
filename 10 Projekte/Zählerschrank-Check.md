@@ -31,6 +31,9 @@ Ein Elektriker fotografiert einen Zählerschrank, und die App sagt ihm, welche M
 | Instagram (Phase 2) | 3 Posts in Canva, Bildtexte fertig, Konto fehlt → [[Instagram]] |
 | Validierung | 0 Fälle, 0 Gespräche, 0 Einträge → [[Validierung & Go-No-Go]], Leitfaden steht → [[Gesprächsleitfaden]] |
 
+## Nachtschicht 08.12.2026 – Schutzkonzept
+[[Schutz von Idee und App]] geschrieben. Kernpunkt: Das Regelwerk (R01–R26) liegt im ausgelieferten App-Bundle und ist im Browser lesbar; Lösung: Auswertung serverseitig (neue Code-Aufgabe in [[Aufgaben]]). Dazu offen: Arbeitgeber-Frage, NDA für Tester, Nutzungsbedingungen, Markenanmeldung nach Namensprüfung. Analyse, keine Rechtsberatung. → [[2026-12-08 Nachtschicht]]
+
 ## Weitere Zielgruppen (Hypothesen, 04.10.2026)
 Idee: nicht nur Elektriker, sondern auch **Hauseigentümer** und **SHK-Betriebe**. Der Kunde weiß vorher, was am Kasten ansteht, und spricht den Elektriker mit einer Mängelliste an.
 
