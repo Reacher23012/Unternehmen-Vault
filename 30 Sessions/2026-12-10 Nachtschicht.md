@@ -6,7 +6,7 @@ datum: 2026-12-10
 
 **Ziel:** Schutzkonzept „Idee und App vor Diebstahl schützen“ für [[Zählerschrank-Check]] als Wissensnotiz erarbeiten (nur Vault, kein Code geändert).
 
-**Ergebnis:** [[Schutz von Idee und App]] geschrieben. PR: PR_VAULT
+**Ergebnis:** [[Schutz von Idee und App]] geschrieben. PR: https://github.com/Reacher23012/Unternehmen-Vault/pull/65
 - Schützbar sind Code (Urheberrecht), Name (Marke) und mit Einschränkungen das Regelwerk als Know-how; die Idee selbst nicht.
 - **Technischer Befund:** `regeln.json` und `regelwerk.ts` stecken im öffentlichen Bundle, der Zugangscode schützt nur die API. Lösung skizziert (serverseitige Auswertung, Route `/bewerte`), als Code-Aufgabe in [[Aufgaben]] angelegt, damit eine spätere Nachtschicht sie umsetzen kann.
 - Vier neue Zeilen unter „Als Nächstes“: Regelwerk serverseitig, Arbeitsvertrag prüfen, NDA/Nutzungsbedingungen, Login + Rate-Limit.
