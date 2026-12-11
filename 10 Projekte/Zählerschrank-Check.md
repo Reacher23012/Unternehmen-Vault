@@ -31,6 +31,9 @@ Ein Elektriker fotografiert einen Zählerschrank, und die App sagt ihm, welche M
 | Instagram (Phase 2) | 3 Posts in Canva, Bildtexte fertig, Konto fehlt → [[Instagram]] |
 | Validierung | 0 Fälle, 0 Gespräche, 0 Einträge → [[Validierung & Go-No-Go]], Leitfaden steht → [[Gesprächsleitfaden]] |
 
+## Schutzkonzept (Nachtschicht 11.12.2026)
+Notiz [[Schutz von Idee und App]]: Idee nicht schützbar, Name per DPMA-Marke, Code per Urheberrecht. **Befund:** Das gesamte Regelwerk steckt im öffentlichen App-Bundle (`regeln.json` + `regelwerk.ts`) und ist damit kein wirksames Geschäftsgeheimnis. Lösung: Regelauswertung serverseitig (neue Code-Aufgabe in [[Aufgaben]]), dazu NDA, Nutzungsbedingungen, Marke. **Offen für Anwalt:** Arbeitgeber-Frage (Nebentätigkeit, Wettbewerb, § 69b UrhG). Nichts davon verdrängt die Gespräche.
+
 ## Weitere Zielgruppen (Hypothesen, 04.10.2026)
 Idee: nicht nur Elektriker, sondern auch **Hauseigentümer** und **SHK-Betriebe**. Der Kunde weiß vorher, was am Kasten ansteht, und spricht den Elektriker mit einer Mängelliste an.
 
