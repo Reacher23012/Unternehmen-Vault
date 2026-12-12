@@ -31,6 +31,9 @@ Ein Elektriker fotografiert einen Zählerschrank, und die App sagt ihm, welche M
 | Instagram (Phase 2) | 3 Posts in Canva, Bildtexte fertig, Konto fehlt → [[Instagram]] |
 | Validierung | 0 Fälle, 0 Gespräche, 0 Einträge → [[Validierung & Go-No-Go]], Leitfaden steht → [[Gesprächsleitfaden]] |
 
+## Schutzkonzept (12.12.2026, Nachtschicht)
+[[Schutz von Idee und App]]: Idee nicht schützbar; Code (Urheberrecht), Name (Marke) und Regelwerk (nur als Geschäftsgeheimnis mit Geheimhaltungsmaßnahmen). **Befund:** `regeln.json` samt Auswertung steckt im App-Bundle, jeder mit Zugriff auf die gehostete App sieht das ganze Regelwerk. Heute (nur lokal) gering, ab Netlify-Livegang oder Mittesten durch Fremde hoch. Lösung skizziert: Auswertung in die Edge Function (`/bewerten`). Offen für Anwalt: Arbeitgeber-Frage (Anstellung, Nebentätigkeit, Wettbewerb). Neue Aufgaben unter „Als Nächstes“ in [[Aufgaben]].
+
 ## Weitere Zielgruppen (Hypothesen, 04.10.2026)
 Idee: nicht nur Elektriker, sondern auch **Hauseigentümer** und **SHK-Betriebe**. Der Kunde weiß vorher, was am Kasten ansteht, und spricht den Elektriker mit einer Mängelliste an.
 
