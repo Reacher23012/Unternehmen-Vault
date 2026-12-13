@@ -31,6 +31,9 @@ Ein Elektriker fotografiert einen Zählerschrank, und die App sagt ihm, welche M
 | Instagram (Phase 2) | 3 Posts in Canva, Bildtexte fertig, Konto fehlt → [[Instagram]] |
 | Validierung | 0 Fälle, 0 Gespräche, 0 Einträge → [[Validierung & Go-No-Go]], Leitfaden steht → [[Gesprächsleitfaden]] |
 
+## Schutz (Nachtschicht 13.12.2026)
+Schutzkonzept steht als Entwurf → [[Schutz von Idee und App]]. **Befund:** Das Vault-Repo auf GitHub ist öffentlich (Regelwerk, Excel, Flyer) → auf Private stellen. Regelwerk liegt zudem im Web-Bundle; Umstellung auf serverseitige Auswertung erst vor dem öffentlichen Livegang. Arbeitgeber-Frage offen (Anwalt). → [[2026-12-13 Nachtschicht]]
+
 ## Weitere Zielgruppen (Hypothesen, 04.10.2026)
 Idee: nicht nur Elektriker, sondern auch **Hauseigentümer** und **SHK-Betriebe**. Der Kunde weiß vorher, was am Kasten ansteht, und spricht den Elektriker mit einer Mängelliste an.
 
