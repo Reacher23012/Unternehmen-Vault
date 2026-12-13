@@ -17,6 +17,10 @@ typ: aufgaben
 - [ ] [[Zählerschrank-Check]]: 20 reale Schränke mit der App erfassen
 
 ## Als Nächstes
+- [ ] [[Zählerschrank-Check]]: **Sofort:** GitHub-Repo `Unternehmen-Vault` auf **Private** stellen (aktuell öffentlich, enthält Regelwerk, Excel, Flyer), Forks prüfen → [[Schutz von Idee und App]]
+- [ ] [[Zählerschrank-Check]]: Arbeitsvertrag prüfen (Nebentätigkeit, Wettbewerb, Verschwiegenheit, § 69b UrhG), dann Kurzberatung Fachanwalt (Arbeitsrecht + IT/Marken) mit Fragenliste aus [[Schutz von Idee und App]]
+- [ ] [[Zählerschrank-Check]]: **Code – Regelwerk serverseitig:** `regelwerk.ts` + `regeln.json` in die Edge Function (`POST /bewerte`: Eingaben rein, ausgelöste Regeln + Fundstelle raus), App-Client umstellen, Tests anpassen, Rate-Limit; nur umsetzen, wenn die App öffentlich online geht (nicht vor den Gesprächen) → [[Schutz von Idee und App]]
+- [ ] [[Zählerschrank-Check]]: Nutzungsbedingungen (kein Kopieren, kein Reverse Engineering, kein automatisiertes Auslesen) + 1-seitige NDA für Tester entwerfen und anwaltlich prüfen lassen → [[Schutz von Idee und App]]
 - [ ] [[Zählerschrank-Check]]: QR-Codes der 3 Druckvorlagen mit dem Handy testen, dann drucken → [[Direktansprache]]
 - [ ] [[Zählerschrank-Check]]: Instagram vorbereiten: Impressum-Link (hängt an [[Rechtliches]]), Canva-Posts 1–3 auf „Zählerklar“ umstellen, Posts 1–10 fachlich gegenlesen → [[Instagram-Posts 1–10]]
 - [ ] [[Zählerschrank-Check]]: Eigene Fotos echter Zählerschränke für Rätsel-Posts sammeln (ohne Adresse, Namen, Zählernummer)
