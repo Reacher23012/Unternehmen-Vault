@@ -11,7 +11,7 @@ projekt: "[[Zählerschrank-Check]]"
 - Neue Notiz [[Schutz von Idee und App]] mit: Schutzmöglichkeiten in Deutschland, technischem Befund, Verträgen, Arbeitgeber-Frage, Schutz durch Tempo, priorisierter Maßnahmenliste.
 - **Befund:** Das gesamte Regelwerk (`regeln.json` + Logik in `regelwerk.ts`) wird im Browser ausgewertet und liegt damit im App-Bundle. Lösung skizziert: Auswertung in die Edge Function (`POST /bewerte`).
 - Vier neue Zeilen unter „Als Nächstes“ in [[Aufgaben]], darunter die Code-Aufgabe „Regelwerk serverseitig“ für eine spätere Nachtschicht.
-- PR: VAULT_PR_URL
+- PR: https://github.com/Reacher23012/Unternehmen-Vault/pull/70
 - Annahmen: Der Befund beruht auf den Quellcode-Importen, ein Build wurde dafür nicht untersucht. Paragrafen und Gebühren stammen aus dem Gedächtnis und sind als „prüfen“ markiert. Die erste „Jetzt“-Aufgabe (Gespräche) braucht echte Gespräche und blieb unangetastet.
 
 ## Offen
