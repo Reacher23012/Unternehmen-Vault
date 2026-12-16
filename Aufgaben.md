@@ -17,6 +17,10 @@ typ: aufgaben
 - [ ] [[Zählerschrank-Check]]: 20 reale Schränke mit der App erfassen
 
 ## Als Nächstes
+- [ ] [[Zählerschrank-Check]]: **Code: Regelwerk serverseitig** – `regelwerk.ts` + `regeln.json` in die Edge Function verlegen, neue Route `POST /bewerte` (Eingaben rein, `Bewertung` raus), App zeigt nur das Ergebnis; Demo-Build mit festen Beispieldaten ohne echtes Regelwerk; Tests mitziehen. Voraussetzung für öffentliche App-Auslieferung → [[Schutz von Idee und App#2. Technischer Befund: Regelwerk liegt im Bundle]]
+- [ ] [[Zählerschrank-Check]]: **Beide GitHub-Repos auf „privat“ prüfen** (Code + Vault), Zugriffe prüfen → [[Schutz von Idee und App]]
+- [ ] [[Zählerschrank-Check]]: Mini-NDA + Nutzungsbedingungen für Tester entwerfen lassen (kein Kopieren/Auslesen, kein Teilen von Zugängen), ⚖ Anwalt → [[Schutz von Idee und App#3. Verträge und Zugang]]
+- [ ] [[Zählerschrank-Check]]: **Arbeitgeber-Frage klären** (Erstberatung Arbeits-/IT-Recht: Rechte an App, Nebentätigkeit, Wettbewerb, Fotos aus Betriebsaufträgen) vor dem ersten bezahlten Kunden → [[Schutz von Idee und App#4. Arbeitgeber-Frage (offen, ⚖ Anwalt / Steuerberater)]]
 - [ ] [[Zählerschrank-Check]]: QR-Codes der 3 Druckvorlagen mit dem Handy testen, dann drucken → [[Direktansprache]]
 - [ ] [[Zählerschrank-Check]]: Instagram vorbereiten: Impressum-Link (hängt an [[Rechtliches]]), Canva-Posts 1–3 auf „Zählerklar“ umstellen, Posts 1–10 fachlich gegenlesen → [[Instagram-Posts 1–10]]
 - [ ] [[Zählerschrank-Check]]: Eigene Fotos echter Zählerschränke für Rätsel-Posts sammeln (ohne Adresse, Namen, Zählernummer)
@@ -34,7 +38,7 @@ typ: aufgaben
 ## Irgendwann
 - [ ] [[Zählerschrank-Check]]: Reel mit Bildschirmaufnahme der App
 - [ ] [[Zählerschrank-Check]]: Double-Opt-in für die Warteliste
-- [ ] [[Zählerschrank-Check]]: Login statt Zugangscode, bevor Kollegen testen
+- [ ] [[Zählerschrank-Check]]: Login statt Zugangscode, bevor Kollegen testen *(laut [[Schutz von Idee und App]] Voraussetzung für Fremd-Zugang, ggf. nach „Als Nächstes“ ziehen)*
 
 ## Erledigt
 - [x] Inbox „Online-Business aufbauen“ geklärt: keine eigene Idee, sondern das Oberziel des Vaults. Es wird über [[Zählerschrank-Check]] verfolgt, siehe [[Ideen-Pipeline]] (04.10.2026)
