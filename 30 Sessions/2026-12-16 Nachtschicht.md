@@ -9,7 +9,7 @@ projekt: "[[Zählerschrank-Check]]"
 Schutzkonzept „Idee und App vor Diebstahl schützen“ als Wissensnotiz schreiben (nur Vault, kein Code geändert).
 
 ## Ergebnis
-- Neue Notiz [[Schutz von Idee und App]]: Schutzmöglichkeiten in Deutschland, technischer Befund, Verträge, Arbeitgeber-Frage, priorisierte Maßnahmenliste. PR: siehe unten (Vault-PR).
+- Neue Notiz [[Schutz von Idee und App]]: Schutzmöglichkeiten in Deutschland, technischer Befund, Verträge, Arbeitgeber-Frage, priorisierte Maßnahmenliste. PR: https://github.com/Reacher23012/Unternehmen-Vault/pull/71.
 - **Befund:** `web/src/regeln.json` und die komplette Logik in `web/src/regelwerk.ts` landen im App-Bundle; die Auswertung läuft im Browser. Bei öffentlicher Auslieferung läge das ganze Regelwerk offen. Lösung skizziert: Auswertung in die Edge Function (`POST /bewerte`).
 - In [[Aufgaben]] vier neue Zeilen unter „Als Nächstes“ (u. a. „Code: Regelwerk serverseitig“ als eigene Zeile für eine spätere Nachtschicht).
 - Kein Code-Repo-PR: Die Aufgabe war reine Vault-Arbeit, der Code wurde nicht verändert.
